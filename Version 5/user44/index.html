@@ -78,12 +78,19 @@ a.skip-main:focus,a.skip-main:active {
     z-index: 999;
 }
         }
+        h2 {
+            color: red;
+        }
+        nav {
+            background-color: purple;
+        }
     </style>
 
     <body>
 <a class="skip-main" tabindex="0" href="#main">Skip to main content</a>
         <!---------------------------------- Begin the nav-bar ----------------------------------->
         <nav class="navbar navbar-expand-md navbar-dark bg-dark">
+            <h2> This is a Nav Bar</h2>
             <div class="container-fluid">
                 <a href="http://shakonet.isd720.com" class="navbar-brand">WebDev</a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
@@ -98,24 +105,24 @@ a.skip-main:focus,a.skip-main:active {
                         </li>
                         <li class="nav-item dropdown">
                             <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                              Link
+                              Hungry?
                             </a>
                             <ul class="dropdown-menu">
-                                <li><a class="dropdown-item" href="#">Action</a></li>
-                                <li><a class="dropdown-item" href="#">Another action</a></li>
+                                <li><a class="dropdown-item" href="https://www.bk.com/">Burger King</a></li>
+                                <li><a class="dropdown-item" href="https://www.mcdonalds.com/">McDonalds</a></li>
                                 <li>
                                     <hr class="dropdown-divider">
                                 </li>
-                                <li><a class="dropdown-item" href="#">Something else here</a></li>
+                                <li><a class="dropdown-item" href="https://www.google.com/">Google it yourself</a></li>
                             </ul>
                         </li>
                         <li class="nav-item">
-                            <a href="mailto:sample@gmail.com?Subject=Hello" class="nav-link disabled" tabindex="-1">Contact</a>
+                            <a href="mailto:BurgerKing@gmail.com?Subject=Hello" tabindex="-1">Contact</a>
                         </li>
                         <!--↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ Edit These Items in your NavBar ↑↑↑↑↑↑↑↑↑↑↑↑↑↑-->
                     </ul>
                     <form class="d-flex">
-                        <button class="btn btn-primary" type="button">Login</button>
+                        <button class="btn btn-primary" type="button" style="background-color: orange">Login</button>
                     </form>
                 </div>
             </div>
