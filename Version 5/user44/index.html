@@ -40,12 +40,12 @@
         .demo-content {
             padding: 15px;
             font-size: 18px;
-            background: #dbdfe5;
+            background: #d2d90b;
             margin-bottom: 15px;
         }
         
         .demo-content.bg-alt {
-            background: #abb1b8;
+            background: #a71289;
 
             .hidden {
     display: none;
@@ -62,7 +62,7 @@ a.skip-main {
 }
 
 a.skip-main:focus,a.skip-main:active {
-    color: #fff;
+    color: #ff00ff;
     background-color: #000;
     left: auto;
     top: auto;
@@ -83,6 +83,9 @@ a.skip-main:focus,a.skip-main:active {
         }
         nav {
             background-color: purple;
+        }
+        li:hover {
+            color: red;
         }
     </style>
 
@@ -107,11 +110,17 @@ a.skip-main:focus,a.skip-main:active {
                             <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
                               Hungry?
                             </a>
-                            <ul class="dropdown-menu">
+                            <ul class="dropdown-menu" style="background-color: yellow">
                                 <li><a class="dropdown-item" href="https://www.bk.com/">Burger King</a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
                                 <li><a class="dropdown-item" href="https://www.mcdonalds.com/">McDonalds</a></li>
                                 <li>
                                     <hr class="dropdown-divider">
+                                </li>
+                                <li>
+                                    <hr class="dropdown-size: 35px; divider">
                                 </li>
                                 <li><a class="dropdown-item" href="https://www.google.com/">Google it yourself</a></li>
                             </ul>
